@@ -1,4 +1,7 @@
-# Printers
+> [!WARNING]
+> Moved to https://github.com/one-zero-eight/monorepo
+
+# ~~Printers~~
 
 ## Table of contents
 
